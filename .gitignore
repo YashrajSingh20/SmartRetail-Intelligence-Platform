@@ -1,0 +1,54 @@
+# ============================================
+# SmartRetail Intelligence — .gitignore
+# ============================================
+
+# Environment & Secrets
+.env
+.env.local
+.env.production
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Raw Data (too large for GitHub)
+data/raw/*.csv
+data/raw/*.zip
+
+# Saved ML Models (too large for GitHub)
+models/saved/*.pkl
+models/saved/*.json
+models/saved/*.joblib
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Distribution
+*.tar.gz
+*.whl

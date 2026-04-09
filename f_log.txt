@@ -1,0 +1,38 @@
+============================================================
+  SmartRetail Intelligence — Sales Forecasting Model
+============================================================
+
+✅ Connected to database
+📊 Fetching daily revenue data...
+   Date range: 2016-10-03 to 2018-08-29
+   Total days: 611
+   Avg daily revenue: R$ 25,241.34
+   Max daily revenue: R$ 175,250.94
+
+🤖 Training Prophet model...
+   Forecast horizon: 30 days
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\bayas\AppData\Local\Programs\Python\Python310\lib\runpy.py", line 289, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "C:\Users\bayas\AppData\Local\Programs\Python\Python310\lib\runpy.py", line 96, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "C:\Users\bayas\AppData\Local\Programs\Python\Python310\lib\runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "models/train_forecast.py", line 209, in <module>
+    main()
+  File "models/train_forecast.py", line 196, in main
+    model, forecast_df = train_prophet_model(revenue_df, forecast_days=30)
+  File "models/train_forecast.py", line 118, in train_prophet_model
+    model = Prophet(
+  File "C:\Users\bayas\.gemini\antigravity\scratch\smartretail\.venv\lib\site-packages\prophet\forecaster.py", line 143, in __init__
+    self._load_stan_backend(stan_backend)
+  File "C:\Users\bayas\.gemini\antigravity\scratch\smartretail\.venv\lib\site-packages\prophet\forecaster.py", line 154, in _load_stan_backend
+    self.stan_backend = StanBackendEnum.get_backend_class(stan_backend)()
+  File "C:\Users\bayas\.gemini\antigravity\scratch\smartretail\.venv\lib\site-packages\prophet\models.py", line 63, in __init__
+    cmdstanpy.set_cmdstan_path(str(local_cmdstan))
+  File "C:\Users\bayas\.gemini\antigravity\scratch\smartretail\.venv\lib\site-packages\cmdstanpy\utils\cmdstan.py", line 164, in set_cmdstan_path
+    validate_cmdstan_path(path)
+  File "C:\Users\bayas\.gemini\antigravity\scratch\smartretail\.venv\lib\site-packages\cmdstanpy\utils\cmdstan.py", line 138, in validate_cmdstan_path
+    raise ValueError(
+ValueError: CmdStan installataion missing makefile, path C:\Users\bayas\.gemini\antigravity\scratch\smartretail\.venv\lib\site-packages\prophet\stan_model\cmdstan-2.31.0 is invalid. You may wish to re-install cmdstan by running command "install_cmdstan --overwrite", or Python code "import cmdstanpy; cmdstanpy.install_cmdstan(overwrite=True)"
